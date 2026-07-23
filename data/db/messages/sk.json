@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "{siteName} — Firma č. 1 v Poľsku pre dovoz áut z Európy",
+    "description": "Profesionálny dovoz áut z EÚ na kľúč. Výber, nákup, doprava a registrácia — všetko na jednom mieste."
+  },
+  "nav": {
+    "catalog": "Katalóg",
+    "about": "O firme",
+    "process": "Proces",
+    "reviews": "Recenzie",
+    "contact": "Kontakt",
+    "consultation": "Získať konzultáciu",
+    "saved": "Uložené"
+  },
+  "header": {
+    "location": "Vroclav, Poľsko",
+    "search": "Hľadať",
+    "searchPlaceholder": "Hľadať auto, značku, model…",
+    "searchNoResults": "Žiadne výsledky",
+    "chooseCity": "Vyberte mesto",
+    "currency": "Mena",
+    "notifications": "Notifikácie",
+    "markAllRead": "Označiť ako prečítané",
+    "noNotifications": "Žiadne notifikácie",
+    "menu": "Menu",
+    "closeMenu": "Zavrieť",
+    "navLabel": "Navigácia",
+    "quickActions": "Rýchle akcie",
+    "n1Title": "Nová ponuka: Volvo XC60",
+    "n1Body": "Pridali sme auto vhodné pre váš rozpočet.",
+    "n1Time": "pred 2 min",
+    "n2Title": "Stav dovozu aktualizovaný",
+    "n2Body": "Vaše auto je na ceste do Poľska.",
+    "n2Time": "pred 1 hod.",
+    "n3Title": "Newsletter {siteName}",
+    "n3Body": "Pozrite si top ponuky týždňa v katalógu.",
+    "n3Time": "Včera"
+  },
+  "hero": {
+    "eyebrow": "NAJLEPŠIA VOĽBA VO VROCLAVE",
+    "viewCatalog": "ZOBRAZIŤ DETAIL",
+    "title": "Nájdite a predajte svoje najlepšie auto jednoducho",
+    "subtitle": "Kompletný dovoz na kľúč — od výberu auta po registráciu v Poľsku. Úspora až 40 % oproti miestnemu trhu.",
+    "reviewsCount": "12K+",
+    "reviewsLabel": "dobrých recenzií",
+    "freeInspection": "Stav: 0",
+    "makeOffer": "ŽIADOSŤ O LEASING",
+    "new": "NOVÉ",
+    "electric": "Najlepšie v triede",
+    "explore": "OBJAVIŤ AUTÁ"
+  },
+  "catalog": {
+    "title": "Náš katalóg automobilov",
+    "subtitle": "Overené ponuky z celej Európy",
+    "model": "Model",
+    "location": "Lokalita",
+    "priceRange": "Cenové rozpätie",
+    "allModels": "Všetky modely",
+    "allLocations": "Všetky lokality",
+    "allPrices": "Všetky ceny",
+    "showCars": "Zobraziť {count} áut",
+    "viewMore": "Zobraziť viac",
+    "getQuote": "Získať ponuku",
+    "priceFrom": "Cena od",
+    "pricePerDay": "Cena za deň",
+    "rentThisCar": "Prenajať auto",
+    "perDay": "/ deň",
+    "newBadge": "Novinka",
+    "freeTestDrive": "Bezplatná prehliadka",
+    "noResults": "Pre vybrané filtre sa nenašli žiadne autá",
+    "brand": "Značka",
+    "allBrands": "Všetky značky",
+    "allCarModels": "Všetky modely",
+    "buyTab": "Kúpiť auto",
+    "rentTab": "Prenájom auta",
+    "advancedSearch": "Pokročilé vyhľadávanie"
+  },
+  "categories": {
+    "hatchback": "Hatchback",
+    "sport": "Šport",
+    "mpv": "MPV",
+    "suv": "SUV",
+    "sedan": "Sedan",
+    "van": "Dodávka",
+    "wagon": "Kombi"
+  },
+  "services": {
+    "title": "Všetky služby, ktoré vám poskytneme",
+    "subtitle": "Komplexný dovoz áut z Európy — výber, nákup, doprava a registrácia.",
+    "statUsersValue": "180K +",
+    "statUsersLabel": "Áut na predaj",
+    "statReviewsValue": "12K +",
+    "statReviewsLabel": "Recenzií klientov",
+    "statCarsValue": "48K +",
+    "statCarsLabel": "Dostupných áut",
+    "import": {
+      "title": "Prenájom auta",
+      "badge": "1200+ dostupných áut",
+      "description": "Široký výber áut na prenájom pre každý rozpočet a príležitosť."
+    },
+    "buy": {
+      "title": "Kúpa auta",
+      "badge": "1200+ dostupných áut",
+      "description": "Overené ponuky z celej Európy s kompletnou históriou VIN."
+    },
+    "sell": {
+      "title": "Predaj auta",
+      "badge": "Inšpekcia",
+      "description": "Predajte svoje auto rýchlo a za najlepšiu cenu."
+    }
+  },
+  "about": {
+    "title": "O firme",
+    "description": "{siteName} je váš asistent pri výbere, nákupe a dodaní vozidla z EÚ do Poľska. Pomáhame klientom úspešne kúpiť moderné auto vo výbornom stave.",
+    "benefit1": {
+      "title": "Bohatá výbava",
+      "description": "Naše vozidlá majú veľmi dobrú výbavu"
+    },
+    "benefit2": {
+      "title": "Transparentná história",
+      "description": "Poskytujeme VIN každého vozidla"
+    },
+    "benefit3": {
+      "title": "Úspora až 40 %",
+      "description": "Auto je možné kúpiť a doviezť výrazne lacnejšie ako v Poľsku"
+    }
+  },
+  "deposit": {
+    "title": "Ako chránime váš depozit?",
+    "description": "V {siteName} je bezpečnosť klienta prioritou. Vytvorili sme transparentný systém ochrany vložených prostriedkov.",
+    "step1": "Depozit na samostatný escrow účet",
+    "step2": "Oficiálna zmluva pred nákupom",
+    "step3": "Overenie auta pred platbou",
+    "step4": "Kompletná dokumentácia transakcie"
+  },
+  "process": {
+    "title": "Proces dovozu auta",
+    "step1": {
+      "title": "Žiadosť na webe",
+      "description": "Odošlete žiadosť so značkou, modelom, rokom a rozpočtom."
+    },
+    "step2": {
+      "title": "Výber auta",
+      "description": "Naši špecialisti hľadajú najlepšie ponuky po celej Európe."
+    },
+    "step3": {
+      "title": "Schválenie",
+      "description": "Pošleme výsledky overenia a fotografie vybraného auta."
+    },
+    "step4": {
+      "title": "Podpis zmluvy",
+      "description": "Všetky podmienky sú v oficiálnej zmluve."
+    },
+    "step5": {
+      "title": "Nákup auta",
+      "description": "Ideme do Európy, auto na mieste skontrolujeme a kúpime."
+    },
+    "step6": {
+      "title": "Doprava do Poľska",
+      "description": "Zabezpečíme prepravu automobilu do Poľska."
+    },
+    "step7": {
+      "title": "Odovzdanie auta",
+      "description": "Auto prevezmete v Poľsku s kompletnou dokumentáciou."
+    },
+    "step8": {
+      "title": "Servis a podpora",
+      "description": "Ponúkame poradenstvo aj po prevzatí vozidla."
+    }
+  },
+  "reviews": {
+    "title": "Naše recenzie",
+    "rating": "4.5",
+    "count": "112 recenzií",
+    "storiesTitle": "Príbehy klientov {siteName}",
+    "usersCount": "180K+ používateľov {siteName}",
+    "usersCountValue": "180K+",
+    "usersCountLabel": "používateľov {siteName}",
+    "review1": "Bez pomoci {siteName} by som kúpil prvé auto, ktoré som našiel, bez znalosti jeho stavu. Nakoniec sme našli rozumnú voľbu.",
+    "review2": "Veľká vďaka za pomoc. Všetko bolo profesionálne, rýchle a efektívne.",
+    "review3": "Som veľmi vďačný za pomoc s dovozom auta z Belgicka, kontrolou technického stavu a dokumentmi.",
+    "review4": "Konkurenčné ceny! Vďaka tomu som kúpil vysnívané auto výhodne!",
+    "review5": "Rýchle vybavenie! Po objednávke bolo auto dodané výnimočne rýchlo.",
+    "review6": "Auto bolo dovezené z Nemecka za týždeň. Pomohli so všetkými formalitami vrátane cla.",
+    "date5days": "pred 5 dňami",
+    "dateWeek": "pred týždňom",
+    "dateMonth": "pred mesiacom",
+    "date3months": "pred 3 mesiacmi"
+  },
+  "trust": {
+    "quality": "Kvalitný výber",
+    "qualityDesc": "Dôkladne overené autá vo veľmi dobrom technickom stave.",
+    "service": "Exkluzívny servis",
+    "serviceDesc": "Individuálny prístup a podpora v každej fáze nákupu.",
+    "transaction": "Rýchla a bezpečná transakcia",
+    "transactionDesc": "Bezpečná platba a kompletná dokumentácia transakcie."
+  },
+  "app": {
+    "title": "Nájdite vysnívané auto ešte ľahšie s aplikáciou",
+    "subtitle": "Prechádzajte katalóg, posielajte žiadosti a sledujte stav dovozu v reálnom čase."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "companyData": "Údaje firmy",
+    "companyName": "AUTO HUNT SP. Z O.O.",
+    "nip": "NIP: 8992778036",
+    "regon": "REGON: 363043005",
+    "krs": "KRS: 0000587303",
+    "headOffice": "Sídlo",
+    "headOfficeAddress": "UL. GWIAŹDZISTA 62 / 12/2, 53-413 WROCŁAW",
+    "office": "Kancelária",
+    "officeAddress": "LEGNICKA 56, 54-204 WROCŁAW",
+    "phone": "Telefón",
+    "email": "E-mail",
+    "hours": "Pracovný čas",
+    "monday": "Pondelok: 9:00 – 18:00",
+    "tuesday": "Utorok: 9:00 – 18:00",
+    "wednesday": "Streda: 9:00 – 18:00",
+    "thursday": "Štvrtok: 9:00 – 18:00",
+    "friday": "Piatok: 9:00 – 18:00",
+    "saturday": "Sobota: ZATVORENÉ",
+    "sunday": "Nedeľa: ZATVORENÉ"
+  },
+  "footer": {
+    "showroom": "Showroom",
+    "catalogLink": "Katalóg áut",
+    "featured": "Odporúčané",
+    "newArrivals": "Novinky",
+    "aboutTitle": "O {siteName}",
+    "aboutUs": "O nás",
+    "process": "Proces dovozu",
+    "reviews": "Recenzie",
+    "helpTitle": "Centrum pomoci",
+    "faq": "FAQ",
+    "support": "Podpora",
+    "privacy": "Ochrana osobných údajov",
+    "newsletter": "Prihláste sa k newsletteru",
+    "emailPlaceholder": "Váš e-mail",
+    "send": "Odoslať",
+    "rights": "© 2026 {siteName}. Všetky práva vyhradené."
+  },
+  "modal": {
+    "consultationTitle": "Získať konzultáciu",
+    "consultationSubtitle": "Zanechajte kontaktné údaje — náš špecialista zavolá do 15 minút.",
+    "quoteTitle": "Získať ponuku",
+    "quoteSubtitle": "Zadajte svoje údaje a pripravíme individuálnu ponuku pre toto auto.",
+    "searchCountry": "Hľadať krajinu…",
+    "errorRequired": "Toto pole je povinné",
+    "errorPhone": "Zadajte platné telefónne číslo",
+    "errorEmail": "Zadajte platnú e-mailovú adresu",
+    "name": "Meno a priezvisko",
+    "phone": "Telefón",
+    "email": "E-mail",
+    "carModel": "Značka a model auta",
+    "budget": "Rozpočet",
+    "message": "Správa",
+    "submit": "Odoslať žiadosť",
+    "success": "Ďakujeme! Čoskoro vás budeme kontaktovať.",
+    "close": "Zavrieť"
+  },
+  "fuel": {
+    "petrol": "Benzín",
+    "diesel": "Diesel",
+    "hybrid": "Hybrid",
+    "electric": "Elektrina"
+  },
+  "favorites": {
+    "toastTitle": "Pridané do obľúbených!",
+    "modalTitle": "Moje obľúbené",
+    "modalSubtitle": "{count, plural, one {# uložené auto} few {# uložené autá} many {# uložených áut} other {# uložených áut}}",
+    "modalSubtitleEmpty": "Uložené autá sa zobrazia tu",
+    "emptyTitle": "Zatiaľ žiadne obľúbené",
+    "emptyDescription": "Kliknite na srdiečko pri aute v katalógu a uložte si ho sem pre neskorší návrat.",
+    "browseCatalog": "Prehliadať katalóg"
+  },
+  "carDetail": {
+    "originCountry": "Krajina pôvodu",
+    "year": "Rok výroby",
+    "mileage": "Nájazd",
+    "engine": "Objem motora",
+    "fuelType": "Typ paliva",
+    "gearbox": "Prevodovka",
+    "drivetrain": "Pohon",
+    "automatic": "Automatická",
+    "manual": "Manuálna",
+    "fwd": "Predný náhon",
+    "rwd": "Zadný náhon",
+    "awd": "Pohon všetkých kolies (4x4)",
+    "marketPrice": "Trhová cena v Poľsku",
+    "ourPrice": "Naša cena",
+    "vin": "VIN"
+  }
+}

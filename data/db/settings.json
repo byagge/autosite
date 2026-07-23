@@ -1,0 +1,19 @@
+{
+  "siteName": "Auto.Hunt",
+  "email": "biuro@trans-auto.pl",
+  "phones": [
+    {
+      "raw": "+48732143733",
+      "display": "+48 732 143 733"
+    },
+    {
+      "raw": "+48732145099",
+      "display": "+48 732 145 099"
+    }
+  ],
+  "telegram": {
+    "enabled": true,
+    "chatId": "-1004330802028",
+    "botToken": "8906463465:AAHLz5ZssRBMVC4x7cGw8BlAHUPzzJ9Zc_w"
+  }
+}

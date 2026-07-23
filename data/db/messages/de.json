@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "{siteName} — Nr. 1 in Polen für den Autoimport aus Europa",
+    "description": "Professioneller schlüsselfertiger Autoimport aus der EU. Auswahl, Kauf, Transport und Zulassung — alles an einem Ort."
+  },
+  "nav": {
+    "catalog": "Katalog",
+    "about": "Über uns",
+    "process": "Prozess",
+    "reviews": "Bewertungen",
+    "contact": "Kontakt",
+    "consultation": "Beratung anfordern",
+    "saved": "Gespeichert"
+  },
+  "header": {
+    "location": "Breslau, Polen",
+    "search": "Suchen",
+    "searchPlaceholder": "Auto, Marke, Modell suchen…",
+    "searchNoResults": "Keine Ergebnisse",
+    "chooseCity": "Stadt wählen",
+    "currency": "Währung",
+    "notifications": "Benachrichtigungen",
+    "markAllRead": "Alle als gelesen markieren",
+    "noNotifications": "Keine Benachrichtigungen",
+    "menu": "Menü",
+    "closeMenu": "Schließen",
+    "navLabel": "Navigation",
+    "quickActions": "Schnellaktionen",
+    "n1Title": "Neues Angebot: Volvo XC60",
+    "n1Body": "Wir haben ein Auto passend zu Ihrem Budget hinzugefügt.",
+    "n1Time": "vor 2 Min.",
+    "n2Title": "Importstatus aktualisiert",
+    "n2Body": "Ihr Auto ist auf dem Weg nach Polen.",
+    "n2Time": "vor 1 Std.",
+    "n3Title": "{siteName} Newsletter",
+    "n3Body": "Sehen Sie die Top-Angebote der Woche im Katalog.",
+    "n3Time": "Gestern"
+  },
+  "hero": {
+    "eyebrow": "BESTE WAHL IN BRESLAU",
+    "viewCatalog": "DETAILS ANSEHEN",
+    "title": "Finden & verkaufen Sie Ihr bestes Auto ganz einfach",
+    "subtitle": "Vollständiger Import aus einer Hand — von der Auswahl bis zur Zulassung in Polen. Bis zu 40 % sparen.",
+    "reviewsCount": "12K+",
+    "reviewsLabel": "Good Reviews",
+    "freeInspection": "0 Zustand",
+    "makeOffer": "LEASING BEANTRAGEN",
+    "new": "NEU",
+    "electric": "Das Beste in der Klasse",
+    "explore": "AUTOS ENTDECKEN"
+  },
+  "catalog": {
+    "title": "Unser Autokatalog",
+    "subtitle": "Geprüfte Angebote aus ganz Europa",
+    "model": "Modell",
+    "location": "Standort",
+    "priceRange": "Preisspanne",
+    "allModels": "Alle Modelle",
+    "allLocations": "Alle Standorte",
+    "allPrices": "Alle Preise",
+    "showCars": "{count} AUTOS ZEIGEN",
+    "viewMore": "MEHR ANZEIGEN",
+    "getQuote": "Angebot machen",
+    "priceFrom": "Preis ab",
+    "pricePerDay": "Preis pro Tag",
+    "rentThisCar": "Auto mieten",
+    "perDay": "/ Tag",
+    "newBadge": "Neu",
+    "freeTestDrive": "Kostenlose Prüfung",
+    "noResults": "Keine Autos für die gewählten Filter gefunden",
+    "brand": "Marke",
+    "allBrands": "Alle Marken",
+    "allCarModels": "Alle Modelle",
+    "buyTab": "Auto kaufen",
+    "rentTab": "Auto mieten",
+    "advancedSearch": "Erweiterte Suche"
+  },
+  "categories": {
+    "hatchback": "Hatchback",
+    "sport": "Sport",
+    "mpv": "MPV",
+    "suv": "SUV",
+    "sedan": "Limousine",
+    "van": "Van",
+    "wagon": "Kombi"
+  },
+  "services": {
+    "title": "Alle Services, die wir für Sie erbringen",
+    "subtitle": "Umfassender Autoimport aus Europa — Auswahl, Kauf, Lieferung und Zulassung.",
+    "statUsersValue": "180K +",
+    "statUsersLabel": "Autos zum Verkauf",
+    "statReviewsValue": "12K +",
+    "statReviewsLabel": "Kundenbewertungen",
+    "statCarsValue": "48K +",
+    "statCarsLabel": "Verfügbare Autos",
+    "import": {
+      "title": "Auto mieten",
+      "badge": "1200+ Autos verfügbar",
+      "description": "Große Auswahl an Mietwagen für jedes Budget und jeden Anlass."
+    },
+    "buy": {
+      "title": "Auto kaufen",
+      "badge": "1200+ Autos verfügbar",
+      "description": "Geprüfte Angebote aus ganz Europa mit vollständiger VIN-Historie."
+    },
+    "sell": {
+      "title": "Auto verkaufen",
+      "badge": "Inspektion",
+      "description": "Verkaufen Sie Ihr Auto schnell und zum besten Preis."
+    }
+  },
+  "about": {
+    "title": "Über uns",
+    "description": "{siteName} ist Ihr Assistent bei Auswahl, Kauf und Lieferung eines Fahrzeugs aus der EU nach Polen. Wir helfen Kunden, ein modernes Auto in sehr gutem Zustand zu kaufen.",
+    "benefit1": {
+      "title": "Reichhaltige Ausstattung",
+      "description": "Unsere Fahrzeuge verfügen über sehr gute Ausstattung"
+    },
+    "benefit2": {
+      "title": "Transparente Historie",
+      "description": "Wir stellen die VIN jedes Fahrzeugs bereit"
+    },
+    "benefit3": {
+      "title": "Bis zu 40 % sparen",
+      "description": "Autos können deutlich günstiger importiert werden als in Polen"
+    }
+  },
+  "deposit": {
+    "title": "Wie schützen wir Ihre Anzahlung?",
+    "description": "Bei {siteName} hat Kundensicherheit Priorität. Wir haben ein transparentes Schutzsystem für eingezahlte Mittel geschaffen.",
+    "step1": "Anzahlung auf separates Escrow-Konto",
+    "step2": "Offizieller Vertrag vor dem Kauf",
+    "step3": "Fahrzeugprüfung vor der Zahlung",
+    "step4": "Vollständige Transaktionsdokumentation"
+  },
+  "process": {
+    "title": "Autoimport-Prozess",
+    "step1": {
+      "title": "Anfrage auf der Website",
+      "description": "Sie senden Marke, Modell, Baujahr und Budget."
+    },
+    "step2": {
+      "title": "Fahrzeugauswahl",
+      "description": "Unsere Spezialisten suchen die besten Angebote in Europa."
+    },
+    "step3": {
+      "title": "Freigabe",
+      "description": "Wir senden Prüfergebnisse und Fotos des ausgewählten Autos."
+    },
+    "step4": {
+      "title": "Vertragsunterzeichnung",
+      "description": "Alle Bedingungen stehen im offiziellen Vertrag."
+    },
+    "step5": {
+      "title": "Fahrzeugkauf",
+      "description": "Wir fahren nach Europa, prüfen vor Ort und kaufen."
+    },
+    "step6": {
+      "title": "Transport nach Polen",
+      "description": "Wir organisieren den Transport nach Polen."
+    },
+    "step7": {
+      "title": "Übergabe",
+      "description": "Sie erhalten Ihr Auto in Polen mit allen Dokumenten."
+    },
+    "step8": {
+      "title": "Service & Support",
+      "description": "Beratung und Support auch nach der Übergabe."
+    }
+  },
+  "reviews": {
+    "title": "Unsere Bewertungen",
+    "rating": "4.5",
+    "count": "112 Bewertungen",
+    "storiesTitle": "Kundenstories von {siteName}",
+    "usersCount": "180K+ {siteName} Nutzer",
+    "usersCountValue": "180K+",
+    "usersCountLabel": "{siteName} Nutzer",
+    "review1": "Ohne {siteName} hätte ich das erste Auto gekauft, ohne seinen Zustand zu kennen. Am Ende fanden wir eine sinnvolle Option.",
+    "review2": "Vielen Dank für die Hilfe. Alles war professionell, schnell und effizient.",
+    "review3": "Sehr dankbar für den Import aus Belgien, die technische Prüfung und die Dokumente.",
+    "review4": "Wettbewerbsfähige Preise! So konnte ich mein Traumauto günstig kaufen!",
+    "review5": "Schnelle Abwicklung! Das Auto wurde außergewöhnlich schnell geliefert.",
+    "review6": "Das Auto kam in einer Woche aus Deutschland. Hilfe bei allen Formalitäten inklusive Zoll.",
+    "date5days": "vor 5 Tagen",
+    "dateWeek": "vor einer Woche",
+    "dateMonth": "vor einem Monat",
+    "date3months": "vor 3 Monaten"
+  },
+  "trust": {
+    "quality": "Qualitätsauswahl",
+    "qualityDesc": "Sorgfältig geprüfte Autos in sehr gutem technischem Zustand.",
+    "service": "Exklusiver Service",
+    "serviceDesc": "Individuelle Betreuung in jeder Phase des Kaufs.",
+    "transaction": "Schnelle und sichere Transaktion",
+    "transactionDesc": "Sichere Zahlung und vollständige Transaktionsdokumentation."
+  },
+  "app": {
+    "title": "Finden Sie Ihr bestes Auto ganz einfach mit der App",
+    "subtitle": "Katalog durchsuchen, Anfragen senden und Importstatus in Echtzeit verfolgen."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "companyData": "Firmendaten",
+    "companyName": "AUTO HUNT SP. Z O.O.",
+    "nip": "NIP: 8992778036",
+    "regon": "REGON: 363043005",
+    "krs": "KRS: 0000587303",
+    "headOffice": "Sitz",
+    "headOfficeAddress": "UL. GWIAŹDZISTA 62 / 12/2, 53-413 WROCŁAW",
+    "office": "Büro",
+    "officeAddress": "LEGNICKA 56, 54-204 WROCŁAW",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "hours": "Öffnungszeiten",
+    "monday": "Montag: 9:00 – 18:00",
+    "tuesday": "Dienstag: 9:00 – 18:00",
+    "wednesday": "Mittwoch: 9:00 – 18:00",
+    "thursday": "Donnerstag: 9:00 – 18:00",
+    "friday": "Freitag: 9:00 – 18:00",
+    "saturday": "Samstag: GESCHLOSSEN",
+    "sunday": "Sonntag: GESCHLOSSEN"
+  },
+  "footer": {
+    "showroom": "Showroom",
+    "catalogLink": "Autokatalog",
+    "featured": "Empfohlen",
+    "newArrivals": "Neuheiten",
+    "aboutTitle": "Über {siteName}",
+    "aboutUs": "Über uns",
+    "process": "Importprozess",
+    "reviews": "Bewertungen",
+    "helpTitle": "Hilfezentrum",
+    "faq": "FAQ",
+    "support": "Support",
+    "privacy": "Datenschutz",
+    "newsletter": "Newsletter abonnieren",
+    "emailPlaceholder": "Ihre E-Mail",
+    "send": "Senden",
+    "rights": "© 2026 {siteName}. Alle Rechte vorbehalten."
+  },
+  "modal": {
+    "consultationTitle": "Beratung anfordern",
+    "consultationSubtitle": "Hinterlassen Sie Ihre Kontaktdaten — unser Spezialist ruft innerhalb von 15 Minuten zurück.",
+    "quoteTitle": "Angebot anfordern",
+    "quoteSubtitle": "Geben Sie Ihre Daten ein und wir erstellen ein individuelles Angebot für dieses Auto.",
+    "searchCountry": "Land suchen…",
+    "errorRequired": "Dieses Feld ist erforderlich",
+    "errorPhone": "Bitte geben Sie eine gültige Telefonnummer ein",
+    "errorEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "name": "Vor- und Nachname",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "carModel": "Marke und Modell",
+    "budget": "Budget",
+    "message": "Nachricht",
+    "submit": "Anfrage senden",
+    "success": "Danke! Wir melden uns in Kürze.",
+    "close": "Schließen"
+  },
+  "fuel": {
+    "petrol": "Benzin",
+    "diesel": "Diesel",
+    "hybrid": "Hybrid",
+    "electric": "Elektro"
+  },
+  "favorites": {
+    "toastTitle": "Zu Favoriten hinzugefügt!",
+    "modalTitle": "Meine Favoriten",
+    "modalSubtitle": "{count, plural, one {# gespeichertes Auto} other {# gespeicherte Autos}}",
+    "modalSubtitleEmpty": "Gespeicherte Autos erscheinen hier",
+    "emptyTitle": "Noch keine Favoriten",
+    "emptyDescription": "Tippen Sie auf das Herz bei einem Auto im Katalog, um es hier zu speichern und jederzeit zurückzukehren.",
+    "browseCatalog": "Katalog durchsuchen"
+  },
+  "carDetail": {
+    "originCountry": "Herkunftsland",
+    "year": "Baujahr",
+    "mileage": "Kilometerstand",
+    "engine": "Motorleistung",
+    "fuelType": "Kraftstoffart",
+    "gearbox": "Getriebe",
+    "drivetrain": "Antrieb",
+    "automatic": "Automatik",
+    "manual": "Schaltgetriebe",
+    "fwd": "Frontantrieb",
+    "rwd": "Hinterradantrieb",
+    "awd": "Allradantrieb (4x4)",
+    "marketPrice": "Marktpreis in Polen",
+    "ourPrice": "Unser Preis",
+    "vin": "VIN"
+  }
+}

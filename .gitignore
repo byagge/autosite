@@ -1,5 +1,3 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
 /node_modules
 /.pnp
@@ -19,19 +17,19 @@
 
 # production
 /build
+/dist
 
-# misc
-.DS_Store
-*.pem
+# env files (keep example)
+.env
+.env.*
+!.env.example
 
-# debug
+# debug / logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
-
-# env files (can opt-in for committing if needed)
-.env*
+*.log
 
 # vercel
 .vercel
@@ -39,3 +37,29 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.history/
+
+# secrets / certs
+*.pem
+*.key
+*.crt
+
+# admin sessions (ephemeral) — rest of data/db is tracked
+/data/db/sessions.json
+
+# uploaded car images (keep placeholders)
+/public/uploads/cars/*
+!/public/uploads/cars/.gitkeep
+!/public/uploads/cars/.gitignore

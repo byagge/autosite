@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "{siteName} — The #1 company for importing cars from Europe",
+    "description": "Full-service EU car import. Selection, purchase, transport and registration — all in one place."
+  },
+  "nav": {
+    "catalog": "Catalog",
+    "about": "About us",
+    "process": "Process",
+    "reviews": "Reviews",
+    "contact": "Contact",
+    "consultation": "Get a consultation",
+    "saved": "Saved"
+  },
+  "header": {
+    "location": "Wrocław, Poland",
+    "search": "Search",
+    "searchPlaceholder": "Search car, brand, model…",
+    "searchNoResults": "No results found",
+    "chooseCity": "Choose a city",
+    "currency": "Currency",
+    "notifications": "Notifications",
+    "markAllRead": "Mark all as read",
+    "noNotifications": "No notifications",
+    "menu": "Menu",
+    "closeMenu": "Close",
+    "navLabel": "Navigation",
+    "quickActions": "Quick actions",
+    "n1Title": "New listing: Volvo XC60",
+    "n1Body": "We've added a car matching your budget.",
+    "n1Time": "2 min ago",
+    "n2Title": "Import status updated",
+    "n2Body": "Your car is on its way to Poland.",
+    "n2Time": "1 hour ago",
+    "n3Title": "{siteName} newsletter",
+    "n3Body": "Check out this week's top deals in the catalog.",
+    "n3Time": "Yesterday"
+  },
+  "hero": {
+    "eyebrow": "THE BEST CHOICE IN WROCŁAW",
+    "viewCatalog": "VIEW DETAILS",
+    "title": "Find and sell your best car with ease",
+    "subtitle": "Full turnkey import service — from choosing a car to registration in Poland. Save up to 40% compared to the local market.",
+    "reviewsCount": "12K+",
+    "reviewsLabel": "positive reviews",
+    "freeInspection": "Condition: 0",
+    "makeOffer": "APPLY FOR LEASING",
+    "new": "NEW",
+    "electric": "Best in class",
+    "explore": "EXPLORE CARS"
+  },
+  "catalog": {
+    "title": "Our car catalog",
+    "subtitle": "Verified listings from all over Europe",
+    "model": "Model",
+    "location": "Location",
+    "priceRange": "Price range",
+    "allModels": "All models",
+    "allLocations": "All locations",
+    "allPrices": "All prices",
+    "showCars": "Show {count} cars",
+    "viewMore": "View more",
+    "getQuote": "Get a quote",
+    "priceFrom": "Price from",
+    "pricePerDay": "Price per day",
+    "rentThisCar": "Rent this car",
+    "perDay": "/ day",
+    "newBadge": "New",
+    "freeTestDrive": "Free inspection",
+    "noResults": "No cars found for the selected filters",
+    "brand": "Brand",
+    "allBrands": "All brands",
+    "allCarModels": "All car models",
+    "buyTab": "Buy Car",
+    "rentTab": "Rent Car",
+    "advancedSearch": "Advanced search"
+  },
+  "categories": {
+    "hatchback": "Hatchback",
+    "sport": "Sport",
+    "mpv": "MPV",
+    "suv": "SUV",
+    "sedan": "Sedan",
+    "van": "Van",
+    "wagon": "Wagon"
+  },
+  "services": {
+    "title": "All the services we provide for you",
+    "subtitle": "Comprehensive car import service from Europe — selection, purchase, delivery and registration.",
+    "statUsersValue": "180K +",
+    "statUsersLabel": "Cars for sale",
+    "statReviewsValue": "12K +",
+    "statReviewsLabel": "Customer reviews",
+    "statCarsValue": "48K +",
+    "statCarsLabel": "Cars available",
+    "import": {
+      "title": "Car rental",
+      "badge": "1200+ cars available",
+      "description": "A wide selection of rental cars for every budget and occasion."
+    },
+    "buy": {
+      "title": "Buy a car",
+      "badge": "1200+ cars available",
+      "description": "Verified listings from all over Europe with full VIN history."
+    },
+    "sell": {
+      "title": "Sell a car",
+      "badge": "Inspection",
+      "description": "Sell your car quickly and at the best price."
+    }
+  },
+  "about": {
+    "title": "About us",
+    "description": "{siteName} is your assistant in choosing, buying and delivering a vehicle from the EU to Poland. We help clients successfully purchase a modern car in very good condition. Thanks to our developed logistics system, we deliver vehicles from any EU country while ensuring optimal delivery times.",
+    "benefit1": {
+      "title": "Rich equipment",
+      "description": "The vehicles we offer come with very good equipment"
+    },
+    "benefit2": {
+      "title": "Transparent history",
+      "description": "We provide the VIN number for every vehicle"
+    },
+    "benefit3": {
+      "title": "Save up to 40%",
+      "description": "A car can be bought and imported much cheaper than in Poland"
+    }
+  },
+  "deposit": {
+    "title": "How do we protect your deposit?",
+    "description": "At {siteName}, client security is a priority. We've created a transparent system to protect deposited funds.",
+    "step1": "Deposit held in a separate escrow account",
+    "step2": "Official agreement before purchase",
+    "step3": "Car inspection before payment",
+    "step4": "Full transaction documentation"
+  },
+  "process": {
+    "title": "Car import process",
+    "step1": {
+      "title": "Submit a request on the website",
+      "description": "You submit a request stating the brand, model, year and budget."
+    },
+    "step2": {
+      "title": "Choosing a car",
+      "description": "Our specialists search for the best offers across Europe for you."
+    },
+    "step3": {
+      "title": "Approval",
+      "description": "We send you the verification results and photos of the selected car."
+    },
+    "step4": {
+      "title": "Signing the agreement",
+      "description": "All terms are included in the official agreement."
+    },
+    "step5": {
+      "title": "Purchasing the car",
+      "description": "We travel to Europe, inspect the car on site and complete the purchase."
+    },
+    "step6": {
+      "title": "Transport to Poland",
+      "description": "We arrange the transport of the car to Poland."
+    },
+    "step7": {
+      "title": "Handover of the car",
+      "description": "You receive your car in Poland with a full set of documents."
+    },
+    "step8": {
+      "title": "Service and support",
+      "description": "We offer advice and support even after you receive the car."
+    }
+  },
+  "reviews": {
+    "title": "Our reviews",
+    "rating": "4.5",
+    "count": "112 reviews",
+    "storiesTitle": "{siteName} customer stories",
+    "usersCount": "180K+ {siteName} users",
+    "usersCountValue": "180K+",
+    "usersCountLabel": "{siteName} users",
+    "review1": "If it weren't for {siteName}'s help, I would have bought the first car I saw, completely unaware of its condition. We inspected over 20 cars in different locations. We finally found a sensible option.",
+    "review2": "Many thanks for the help. They helped me and my husband choose our first car. Everything was done professionally, quickly and smoothly.",
+    "review3": "I am very grateful to the company for helping me import a car from Belgium, checking its technical condition and preparing the documents.",
+    "review4": "Competitive prices! Car prices are really attractive compared to other companies. Thanks to that I was able to buy my dream car at a very good price!",
+    "review5": "Fast order fulfillment! After placing the order, the car was delivered exceptionally quickly. I definitely recommend this company!",
+    "review6": "The car was delivered from Germany in just a week. They helped with all the paperwork, including customs clearance and the relevant documents.",
+    "date5days": "5 days ago",
+    "dateWeek": "a week ago",
+    "dateMonth": "a month ago",
+    "date3months": "3 months ago"
+  },
+  "trust": {
+    "quality": "Quality selection",
+    "qualityDesc": "Carefully inspected cars in very good technical condition.",
+    "service": "Premium service",
+    "serviceDesc": "A personal approach and support at every stage of the purchase.",
+    "transaction": "Fast and secure transaction",
+    "transactionDesc": "Secure payment and complete transaction documentation."
+  },
+  "app": {
+    "title": "Find your dream car even easier with the app",
+    "subtitle": "Browse the catalog, submit requests and track your import status in real time."
+  },
+  "contact": {
+    "title": "Contact",
+    "companyData": "Company details",
+    "companyName": "AUTO HUNT SP. Z O.O.",
+    "nip": "Tax ID: 8992778036",
+    "regon": "REGON: 363043005",
+    "krs": "KRS: 0000587303",
+    "headOffice": "Registered office",
+    "headOfficeAddress": "UL. GWIAŹDZISTA 62 / 12/2, 53-413 WROCŁAW",
+    "office": "Office address",
+    "officeAddress": "LEGNICKA 56, 54-204 WROCŁAW",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Working hours",
+    "monday": "Monday: 9:00 AM – 6:00 PM",
+    "tuesday": "Tuesday: 9:00 AM – 6:00 PM",
+    "wednesday": "Wednesday: 9:00 AM – 6:00 PM",
+    "thursday": "Thursday: 9:00 AM – 6:00 PM",
+    "friday": "Friday: 9:00 AM – 6:00 PM",
+    "saturday": "Saturday: CLOSED",
+    "sunday": "Sunday: CLOSED"
+  },
+  "footer": {
+    "showroom": "Showroom",
+    "catalogLink": "Car catalog",
+    "featured": "Featured",
+    "newArrivals": "New arrivals",
+    "aboutTitle": "About {siteName}",
+    "aboutUs": "About us",
+    "process": "Import process",
+    "reviews": "Reviews",
+    "helpTitle": "Help center",
+    "faq": "FAQ",
+    "support": "Support",
+    "privacy": "Privacy policy",
+    "newsletter": "Subscribe to our newsletter",
+    "emailPlaceholder": "Your email",
+    "send": "Send",
+    "rights": "© 2026 {siteName}. All rights reserved."
+  },
+  "modal": {
+    "consultationTitle": "Get a consultation",
+    "consultationSubtitle": "Leave your contact details — our specialist will call you back within 15 minutes.",
+    "quoteTitle": "Get a quote",
+    "quoteSubtitle": "Share your details and we'll prepare a personal quote for this car.",
+    "searchCountry": "Search country…",
+    "errorRequired": "This field is required",
+    "errorPhone": "Please enter a valid phone number",
+    "errorEmail": "Please enter a valid email address",
+    "name": "Full name",
+    "phone": "Phone",
+    "email": "Email",
+    "carModel": "Car brand and model",
+    "budget": "Budget (PLN)",
+    "message": "Message",
+    "submit": "Send request",
+    "success": "Thank you! We will contact you shortly.",
+    "close": "Close"
+  },
+  "fuel": {
+    "petrol": "Petrol",
+    "diesel": "Diesel",
+    "hybrid": "Hybrid",
+    "electric": "Electric"
+  },
+  "favorites": {
+    "toastTitle": "Added to favorites!",
+    "modalTitle": "My favorites",
+    "modalSubtitle": "{count, plural, one {# saved car} other {# saved cars}}",
+    "modalSubtitleEmpty": "Cars you save will appear here",
+    "emptyTitle": "No favorites yet",
+    "emptyDescription": "Tap the heart on any car in the catalog to save it here and come back to it anytime.",
+    "browseCatalog": "Browse catalog"
+  },
+  "carDetail": {
+    "originCountry": "Country of origin",
+    "year": "Production year",
+    "mileage": "Mileage",
+    "engine": "Engine",
+    "fuelType": "Fuel type",
+    "gearbox": "Gearbox",
+    "drivetrain": "Drivetrain",
+    "automatic": "Automatic",
+    "manual": "Manual",
+    "fwd": "Front-wheel drive",
+    "rwd": "Rear-wheel drive",
+    "awd": "All-wheel drive (4x4)",
+    "marketPrice": "Market price in Poland",
+    "ourPrice": "Our price",
+    "vin": "VIN"
+  }
+}

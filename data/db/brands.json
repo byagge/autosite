@@ -1,0 +1,62 @@
+[
+  {
+    "id": "toyota",
+    "name": "Toyota",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Toyota.svg/120px-Toyota.svg.png"
+  },
+  {
+    "id": "hyundai",
+    "name": "Hyundai",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_Motor_Company_logo.svg/120px-Hyundai_Motor_Company_logo.svg.png"
+  },
+  {
+    "id": "volvo",
+    "name": "Volvo",
+    "logoUrl": "https://images.seeklogo.com/logo-png/15/2/volvo-logo-png_seeklogo-150599.png"
+  },
+  {
+    "id": "volkswagen",
+    "name": "Volkswagen",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Volkswagen_logo_2019.svg/120px-Volkswagen_logo_2019.svg.png"
+  },
+  {
+    "id": "ford",
+    "name": "Ford",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ford_logo_flat.svg/120px-Ford_logo_flat.svg.png"
+  },
+  {
+    "id": "lexus",
+    "name": "Lexus",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/Lexus_division_emblem.svg/500px-Lexus_division_emblem.svg.png?_=20220206062040"
+  },
+  {
+    "id": "nissan",
+    "name": "Nissan",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Nissan_2020_logo.svg"
+  },
+  {
+    "id": "audi",
+    "name": "Audi",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Audi-Logo_2016.svg/120px-Audi-Logo_2016.svg.png"
+  },
+  {
+    "id": "kia",
+    "name": "Kia",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/KIA_logo3.svg/1280px-KIA_logo3.svg.png"
+  },
+  {
+    "id": "peugeot",
+    "name": "Peugeot",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9d/Peugeot_2021_Logo.svg/250px-Peugeot_2021_Logo.svg.png"
+  },
+  {
+    "id": "bmw",
+    "name": "BMW",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/BMW_logo_%28gray%29.svg/120px-BMW_logo_%28gray%29.svg.png"
+  },
+  {
+    "id": "mercedes-benz",
+    "name": "Mercedes-Benz",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Mercedes-Logo.svg/120px-Mercedes-Logo.svg.png"
+  }
+]

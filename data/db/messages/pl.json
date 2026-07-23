@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "{siteName} — Firma №1 w Polsce w sprowadzaniu samochodów z Europy",
+    "description": "Profesjonalny import samochodów z UE pod klucz. Wybór, zakup, transport i rejestracja — wszystko w jednym miejscu."
+  },
+  "nav": {
+    "catalog": "Katalog",
+    "about": "O firmie",
+    "process": "Proces",
+    "reviews": "Opinie",
+    "contact": "Kontakt",
+    "consultation": "Uzyskaj konsultację",
+    "saved": "Zapisane"
+  },
+  "header": {
+    "location": "Wrocław, Polska",
+    "search": "Szukaj",
+    "searchPlaceholder": "Szukaj auta, marki, modelu…",
+    "searchNoResults": "Brak wyników",
+    "chooseCity": "Wybierz miasto",
+    "currency": "Waluta",
+    "notifications": "Powiadomienia",
+    "markAllRead": "Oznacz jako przeczytane",
+    "noNotifications": "Brak powiadomień",
+    "menu": "Menu",
+    "closeMenu": "Zamknij",
+    "navLabel": "Nawigacja",
+    "quickActions": "Szybkie akcje",
+    "n1Title": "Nowa oferta: Volvo XC60",
+    "n1Body": "Dodaliśmy auto pasujące do Twojego budżetu.",
+    "n1Time": "2 min temu",
+    "n2Title": "Status importu zaktualizowany",
+    "n2Body": "Twój samochód jest w drodze do Polski.",
+    "n2Time": "1 godz. temu",
+    "n3Title": "Newsletter {siteName}",
+    "n3Body": "Sprawdź top oferty tygodnia w katalogu.",
+    "n3Time": "Wczoraj"
+  },
+  "hero": {
+    "eyebrow": "NAJLEPSZY WYBÓR WE WROCŁAWIU",
+    "viewCatalog": "ZOBACZ SZCZEGÓŁY",
+    "title": "Znajdź i sprzedaj swoje najlepsze auto łatwo",
+    "subtitle": "Pełna obsługa importu pod klucz — od wyboru auta po rejestrację w Polsce. Oszczędności do 40% w porównaniu z rynkiem lokalnym.",
+    "reviewsCount": "12K+",
+    "reviewsLabel": "pozytywnych opinii",
+    "freeInspection": "Stan: 0",
+    "makeOffer": "WNIOSEK O LEASING",
+    "new": "NOWY",
+    "electric": "Najlepszy w klasie",
+    "explore": "ODKRYJ AUTA"
+  },
+  "catalog": {
+    "title": "Nasz katalog samochodów",
+    "subtitle": "Zweryfikowane oferty z całej Europy",
+    "model": "Model",
+    "location": "Lokalizacja",
+    "priceRange": "Zakres cen",
+    "allModels": "Wszystkie modele",
+    "allLocations": "Wszystkie lokalizacje",
+    "allPrices": "Wszystkie ceny",
+    "showCars": "Pokaż {count} aut",
+    "viewMore": "Zobacz więcej",
+    "getQuote": "Uzyskaj wycenę",
+    "priceFrom": "Cena od",
+    "pricePerDay": "Cena za dobę",
+    "rentThisCar": "Wynajmij auto",
+    "perDay": "/ doba",
+    "newBadge": "Nowość",
+    "freeTestDrive": "Bezpłatna inspekcja",
+    "noResults": "Nie znaleziono samochodów dla wybranych filtrów",
+    "brand": "Marka",
+    "allBrands": "Wszystkie marki",
+    "allCarModels": "Wszystkie modele",
+    "buyTab": "Kupno auta",
+    "rentTab": "Wynajem auta",
+    "advancedSearch": "Szukanie zaawansowane"
+  },
+  "categories": {
+    "hatchback": "Hatchback",
+    "sport": "Sport",
+    "mpv": "MPV",
+    "suv": "SUV",
+    "sedan": "Sedan",
+    "van": "Van",
+    "wagon": "Kombi"
+  },
+  "services": {
+    "title": "Wszystkie usługi, które dla Ciebie zapewniamy",
+    "subtitle": "Kompleksowa obsługa importu samochodów z Europy — wybór, zakup, dostawa i rejestracja.",
+    "statUsersValue": "180K +",
+    "statUsersLabel": "Aut na sprzedaż",
+    "statReviewsValue": "12K +",
+    "statReviewsLabel": "Opinii klientów",
+    "statCarsValue": "48K +",
+    "statCarsLabel": "Dostępnych aut",
+    "import": {
+      "title": "Wynajem auta",
+      "badge": "1200+ dostępnych aut",
+      "description": "Szeroki wybór aut do wynajęcia na każdy budżet i okazję."
+    },
+    "buy": {
+      "title": "Kupno auta",
+      "badge": "1200+ dostępnych aut",
+      "description": "Zweryfikowane oferty z całej Europy z pełną historią VIN."
+    },
+    "sell": {
+      "title": "Sprzedaż auta",
+      "badge": "Inspekcja",
+      "description": "Sprzedaj swoje auto szybko i po najlepszej cenie."
+    }
+  },
+  "about": {
+    "title": "O firmie",
+    "description": "{siteName} jest Twoim asystentem w wyborze, zakupie i dostarczeniu pojazdu z UE do Polski. Pomagamy klientom dokonać udanego zakupu nowoczesnego samochodu w bardzo dobrym stanie. Dzięki rozwiniętemu systemowi logistycznemu dostarczamy pojazdy z dowolnego kraju UE zapewniając optymalny czas dostawy.",
+    "benefit1": {
+      "title": "Bogate wyposażenie",
+      "description": "Oferowane przez nas pojazdy posiadają bardzo dobre wyposażenie"
+    },
+    "benefit2": {
+      "title": "Przejrzysta historia",
+      "description": "Udostępniamy numery VIN każdego pojazdu"
+    },
+    "benefit3": {
+      "title": "Oszczędności do 40%",
+      "description": "Samochód można kupić i sprowadzić znacznie taniej niż w Polsce"
+    }
+  },
+  "deposit": {
+    "title": "Jak chronimy Twój depozyt?",
+    "description": "W {siteName} bezpieczeństwo klienta to priorytet. Stworzyliśmy przejrzysty system ochrony wpłaconych środków.",
+    "step1": "Depozyt na osobne konto escrow",
+    "step2": "Oficjalna umowa przed zakupem",
+    "step3": "Weryfikacja auta przed płatnością",
+    "step4": "Pełna dokumentacja transakcji"
+  },
+  "process": {
+    "title": "Proces sprowadzania auta",
+    "step1": {
+      "title": "Zgłoszenie na stronie",
+      "description": "Składasz zgłoszenie, podając markę, model, rok produkcji oraz budżet."
+    },
+    "step2": {
+      "title": "Wybór samochodu",
+      "description": "Nasi specjaliści wyszukują dla Ciebie najlepsze oferty w całej Europie."
+    },
+    "step3": {
+      "title": "Akceptacja",
+      "description": "Przesyłamy wyniki weryfikacji oraz zdjęcia wybranego auta."
+    },
+    "step4": {
+      "title": "Podpisanie umowy",
+      "description": "Wszystkie warunki są zawarte w oficjalnej umowie."
+    },
+    "step5": {
+      "title": "Zakup samochodu",
+      "description": "Jedziemy do Europy, sprawdzamy auto na miejscu i dokonujemy zakupu."
+    },
+    "step6": {
+      "title": "Transport do Polski",
+      "description": "Organizujemy przewóz samochodu na teren Polski."
+    },
+    "step7": {
+      "title": "Przekazanie samochodu",
+      "description": "Odbierasz swój samochód w Polsce z pełnym pakietem dokumentów."
+    },
+    "step8": {
+      "title": "Serwis i wsparcie",
+      "description": "Oferujemy doradztwo oraz wsparcie także po odbiorze samochodu."
+    }
+  },
+  "reviews": {
+    "title": "Nasze opinie",
+    "rating": "4.5",
+    "count": "112 recenzji",
+    "storiesTitle": "Historie klientów {siteName}",
+    "usersCount": "180K+ użytkowników {siteName}",
+    "usersCountValue": "180K+",
+    "usersCountLabel": "Użytkowników {siteName}",
+    "review1": "Gdyby nie pomoc {siteName}, kupiłbym pierwszy lepszy samochód, zupełnie nieświadomy jego stanu. Skontrolowaliśmy ponad 20 samochodów w różnych lokalizacjach. W końcu znaleźliśmy sensowną opcję.",
+    "review2": "Wielkie podziękowania za pomoc. Pomogli mi i mojemu mężowi wybrać nasz pierwszy samochód. Wszystko odbyło się profesjonalnie, szybko i sprawnie.",
+    "review3": "Jestem bardzo wdzięczny firmie za pomoc w sprowadzeniu samochodu z Belgii, sprawdzeniu jego stanu technicznego i sporządzeniu dokumentów.",
+    "review4": "Konkurencyjne ceny! Ceny samochodów są naprawdę atrakcyjne w porównaniu do innych firm. Dzięki temu mogłem nabyć wymarzone auto w bardzo korzystnej cenie!",
+    "review5": "Szybka realizacja zamówienia! Po złożeniu zamówienia, samochód został dostarczony wyjątkowo szybko. Zdecydowanie polecam tę firmę!",
+    "review6": "Samochód został dostarczony z Niemiec w ciągu zaledwie tygodnia. Pomogli we wszystkich formalnościach, aż do odprawy celnej i odpowiednich dokumentów.",
+    "date5days": "5 dni temu",
+    "dateWeek": "tydzień temu",
+    "dateMonth": "miesiąc temu",
+    "date3months": "3 miesiące temu"
+  },
+  "trust": {
+    "quality": "Jakościowy wybór",
+    "qualityDesc": "Starannie sprawdzone samochody w bardzo dobrym stanie technicznym.",
+    "service": "Ekskluzywna obsługa",
+    "serviceDesc": "Indywidualne podejście i wsparcie na każdym etapie zakupu.",
+    "transaction": "Szybka i bezpieczna transakcja",
+    "transactionDesc": "Bezpieczna płatność i pełna dokumentacja transakcji."
+  },
+  "app": {
+    "title": "Znajdź swój wymarzony samochód jeszcze łatwiej z aplikacją",
+    "subtitle": "Przeglądaj katalog, składaj wnioski i śledź status importu w czasie rzeczywistym."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "companyData": "Dane firmy",
+    "companyName": "AUTO HUNT SP. Z O.O.",
+    "nip": "NIP: 8992778036",
+    "regon": "REGON: 363043005",
+    "krs": "KRS: 0000587303",
+    "headOffice": "Adres siedziby",
+    "headOfficeAddress": "UL. GWIAŹDZISTA 62 / 12/2, 53-413 WROCŁAW",
+    "office": "Adres biura",
+    "officeAddress": "LEGNICKA 56, 54-204 WROCŁAW",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "hours": "Godziny pracy",
+    "monday": "Poniedziałek: 9:00 – 18:00",
+    "tuesday": "Wtorek: 9:00 – 18:00",
+    "wednesday": "Środa: 9:00 – 18:00",
+    "thursday": "Czwartek: 9:00 – 18:00",
+    "friday": "Piątek: 9:00 – 18:00",
+    "saturday": "Sobota: NIECZYNNE",
+    "sunday": "Niedziela: NIECZYNNE"
+  },
+  "footer": {
+    "showroom": "Salon",
+    "catalogLink": "Katalog aut",
+    "featured": "Polecane",
+    "newArrivals": "Nowości",
+    "aboutTitle": "O {siteName}",
+    "aboutUs": "O nas",
+    "process": "Proces importu",
+    "reviews": "Opinie",
+    "helpTitle": "Centrum pomocy",
+    "faq": "FAQ",
+    "support": "Wsparcie",
+    "privacy": "Polityka prywatności",
+    "newsletter": "Zapisz się do newslettera",
+    "emailPlaceholder": "Twój e-mail",
+    "send": "Wyślij",
+    "rights": "© 2026 {siteName}. Wszelkie prawa zastrzeżone."
+  },
+  "modal": {
+    "consultationTitle": "Uzyskaj konsultację",
+    "consultationSubtitle": "Zostaw dane kontaktowe — nasz specjalista oddzwoni w ciągu 15 minut.",
+    "quoteTitle": "Uzyskaj wycenę",
+    "quoteSubtitle": "Podaj swoje dane, a przygotujemy indywidualną wycenę dla tego auta.",
+    "searchCountry": "Szukaj kraju…",
+    "errorRequired": "To pole jest wymagane",
+    "errorPhone": "Podaj prawidłowy numer telefonu",
+    "errorEmail": "Podaj prawidłowy adres e-mail",
+    "name": "Imię i nazwisko",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "carModel": "Marka i model auta",
+    "budget": "Budżet (PLN)",
+    "message": "Wiadomość",
+    "submit": "Wyślij zgłoszenie",
+    "success": "Dziękujemy! Skontaktujemy się z Tobą wkrótce.",
+    "close": "Zamknij"
+  },
+  "fuel": {
+    "petrol": "Benzyna",
+    "diesel": "Diesel",
+    "hybrid": "Hybryda",
+    "electric": "Elektryczny"
+  },
+  "favorites": {
+    "toastTitle": "Dodano do ulubionych!",
+    "modalTitle": "Moje ulubione",
+    "modalSubtitle": "{count, plural, one {# zapisane auto} few {# zapisane auta} many {# zapisanych aut} other {# zapisanych aut}}",
+    "modalSubtitleEmpty": "Zapisane auta pojawią się tutaj",
+    "emptyTitle": "Brak ulubionych",
+    "emptyDescription": "Kliknij serduszko przy aucie w katalogu, aby dodać je tutaj i wrócić do niego w dowolnym momencie.",
+    "browseCatalog": "Przeglądaj katalog"
+  },
+  "carDetail": {
+    "originCountry": "Kraj pochodzenia",
+    "year": "Rok produkcji",
+    "mileage": "Przebieg",
+    "engine": "Pojemność silnika",
+    "fuelType": "Rodzaj paliwa",
+    "gearbox": "Skrzynia biegów",
+    "drivetrain": "Napęd",
+    "automatic": "Automatyczna",
+    "manual": "Manualna",
+    "fwd": "Na przednie koła",
+    "rwd": "Na tylne koła",
+    "awd": "Na cztery koła (4x4)",
+    "marketPrice": "Cena na rynku w Polsce",
+    "ourPrice": "Nasza cena",
+    "vin": "VIN"
+  }
+}
