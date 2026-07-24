@@ -1,13 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/Button";
 import { Lock } from "lucide-react";
 import { BrandName } from "@/components/providers/SiteBrandProvider";
 
 export function LoginForm() {
-  const router = useRouter();
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
@@ -19,6 +17,7 @@ export function LoginForm() {
 
     const res = await fetch("/api/admin/login", {
       method: "POST",
+      credentials: "same-origin",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ password }),
     });
@@ -29,8 +28,8 @@ export function LoginForm() {
       return;
     }
 
-    router.push("/admin");
-    router.refresh();
+    // Full navigation so the new session cookie is always sent (avoids RSC cache loop).
+    window.location.assign("/admin");
   };
 
   return (
