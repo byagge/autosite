@@ -4,7 +4,7 @@
     "description": "Full-service EU car import. Selection, purchase, transport and registration — all in one place."
   },
   "nav": {
-    "catalog": "Catalog",
+    "catalog": "Offers",
     "about": "About us",
     "process": "Process",
     "reviews": "Reviews",
@@ -26,32 +26,32 @@
     "closeMenu": "Close",
     "navLabel": "Navigation",
     "quickActions": "Quick actions",
-    "n1Title": "New listing: Volvo XC60",
-    "n1Body": "We've added a car matching your budget.",
+    "n1Title": "New offer: Volvo XC60",
+    "n1Body": "We found a car matching your import budget.",
     "n1Time": "2 min ago",
     "n2Title": "Import status updated",
     "n2Body": "Your car is on its way to Poland.",
     "n2Time": "1 hour ago",
     "n3Title": "{siteName} newsletter",
-    "n3Body": "Check out this week's top deals in the catalog.",
+    "n3Body": "This week's best import offers.",
     "n3Time": "Yesterday"
   },
   "hero": {
-    "eyebrow": "THE BEST CHOICE IN WROCŁAW",
+    "eyebrow": "TURNKEY CAR IMPORT",
     "viewCatalog": "VIEW DETAILS",
-    "title": "Find and sell your best car with ease",
-    "subtitle": "Full turnkey import service — from choosing a car to registration in Poland. Save up to 40% compared to the local market.",
+    "title": "We import cars from Europe — turnkey",
+    "subtitle": "Full turnkey import: selection, purchase abroad, transport and registration in Poland. Save up to 40% vs the local market.",
     "reviewsCount": "12K+",
     "reviewsLabel": "positive reviews",
     "freeInspection": "Condition: 0",
-    "makeOffer": "APPLY FOR LEASING",
+    "makeOffer": "GET A CONSULTATION",
     "new": "NEW",
     "electric": "Best in class",
-    "explore": "EXPLORE CARS"
+    "explore": "BROWSE OFFERS"
   },
   "catalog": {
-    "title": "Our car catalog",
-    "subtitle": "Verified listings from all over Europe",
+    "title": "Cars we can import for you",
+    "subtitle": "Example verified offers from across Europe",
     "model": "Model",
     "location": "Location",
     "priceRange": "Price range",
@@ -63,7 +63,7 @@
     "getQuote": "Get a quote",
     "priceFrom": "Price from",
     "pricePerDay": "Price per day",
-    "rentThisCar": "Rent this car",
+    "rentThisCar": "Request this car",
     "perDay": "/ day",
     "newBadge": "New",
     "freeTestDrive": "Free inspection",
@@ -71,8 +71,8 @@
     "brand": "Brand",
     "allBrands": "All brands",
     "allCarModels": "All car models",
-    "buyTab": "Buy Car",
-    "rentTab": "Rent Car",
+    "buyTab": "Import offers",
+    "rentTab": "Featured",
     "advancedSearch": "Advanced search"
   },
   "categories": {
@@ -85,33 +85,33 @@
     "wagon": "Wagon"
   },
   "services": {
-    "title": "All the services we provide for you",
-    "subtitle": "Comprehensive car import service from Europe — selection, purchase, delivery and registration.",
+    "title": "Everything you need to import a car",
+    "subtitle": "End-to-end car import from Europe — selection, purchase, delivery and registration.",
     "statUsersValue": "180K +",
-    "statUsersLabel": "Cars for sale",
+    "statUsersLabel": "Cars imported",
     "statReviewsValue": "12K +",
     "statReviewsLabel": "Customer reviews",
     "statCarsValue": "48K +",
-    "statCarsLabel": "Cars available",
+    "statCarsLabel": "Successful imports",
     "import": {
-      "title": "Car rental",
-      "badge": "1200+ cars available",
-      "description": "A wide selection of rental cars for every budget and occasion."
+      "title": "Car selection",
+      "badge": "EU-wide search",
+      "description": "We find and verify the right car across Europe for your budget and needs."
     },
     "buy": {
-      "title": "Buy a car",
-      "badge": "1200+ cars available",
-      "description": "Verified listings from all over Europe with full VIN history."
+      "title": "Purchase abroad",
+      "badge": "On-site inspection",
+      "description": "We inspect the car in person, buy it for you and handle the paperwork."
     },
     "sell": {
-      "title": "Sell a car",
-      "badge": "Inspection",
-      "description": "Sell your car quickly and at the best price."
+      "title": "Delivery & registration",
+      "badge": "Turnkey",
+      "description": "Transport to Poland, customs formalities and help with registration — ready to drive."
     }
   },
   "about": {
     "title": "About us",
-    "description": "{siteName} is your assistant in choosing, buying and delivering a vehicle from the EU to Poland. We help clients successfully purchase a modern car in very good condition. Thanks to our developed logistics system, we deliver vehicles from any EU country while ensuring optimal delivery times.",
+    "description": "{siteName} specializes in importing cars from the EU to Poland. We help you choose, buy abroad and deliver a modern vehicle in very good condition — with full documentation and optimal delivery times.",
     "benefit1": {
       "title": "Rich equipment",
       "description": "The vehicles we offer come with very good equipment"
@@ -191,9 +191,9 @@
     "quality": "Quality selection",
     "qualityDesc": "Carefully inspected cars in very good technical condition.",
     "service": "Premium service",
-    "serviceDesc": "A personal approach and support at every stage of the purchase.",
+    "serviceDesc": "Personal support at every stage of the import.",
     "transaction": "Fast and secure transaction",
-    "transactionDesc": "Secure payment and complete transaction documentation."
+    "transactionDesc": "Secure payments and full documentation of the import deal."
   },
   "app": {
     "title": "Find your dream car even easier with the app",
@@ -222,8 +222,8 @@
     "sunday": "Sunday: CLOSED"
   },
   "footer": {
-    "showroom": "Showroom",
-    "catalogLink": "Car catalog",
+    "showroom": "Offers",
+    "catalogLink": "Import offers",
     "featured": "Featured",
     "newArrivals": "New arrivals",
     "aboutTitle": "About {siteName}",
@@ -241,9 +241,9 @@
   },
   "modal": {
     "consultationTitle": "Get a consultation",
-    "consultationSubtitle": "Leave your contact details — our specialist will call you back within 15 minutes.",
-    "quoteTitle": "Get a quote",
-    "quoteSubtitle": "Share your details and we'll prepare a personal quote for this car.",
+    "consultationSubtitle": "Leave your details — we will advise on importing a car from Europe within 15 minutes.",
+    "quoteTitle": "Import quote",
+    "quoteSubtitle": "Tell us what you need — we will prepare an import quote for this car.",
     "searchCountry": "Search country…",
     "errorRequired": "This field is required",
     "errorPhone": "Please enter a valid phone number",
@@ -270,8 +270,8 @@
     "modalSubtitle": "{count, plural, one {# saved car} other {# saved cars}}",
     "modalSubtitleEmpty": "Cars you save will appear here",
     "emptyTitle": "No favorites yet",
-    "emptyDescription": "Tap the heart on any car in the catalog to save it here and come back to it anytime.",
-    "browseCatalog": "Browse catalog"
+    "emptyDescription": "Tap the heart on any offer to save it and come back anytime.",
+    "browseCatalog": "Browse offers"
   },
   "carDetail": {
     "originCountry": "Country of origin",

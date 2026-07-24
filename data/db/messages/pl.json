@@ -4,7 +4,7 @@
     "description": "Profesjonalny import samochodów z UE pod klucz. Wybór, zakup, transport i rejestracja — wszystko w jednym miejscu."
   },
   "nav": {
-    "catalog": "Katalog",
+    "catalog": "Oferty",
     "about": "O firmie",
     "process": "Proces",
     "reviews": "Opinie",
@@ -27,31 +27,31 @@
     "navLabel": "Nawigacja",
     "quickActions": "Szybkie akcje",
     "n1Title": "Nowa oferta: Volvo XC60",
-    "n1Body": "Dodaliśmy auto pasujące do Twojego budżetu.",
+    "n1Body": "Znaleźliśmy auto pasujące do Twojego budżetu na import.",
     "n1Time": "2 min temu",
     "n2Title": "Status importu zaktualizowany",
     "n2Body": "Twój samochód jest w drodze do Polski.",
     "n2Time": "1 godz. temu",
     "n3Title": "Newsletter {siteName}",
-    "n3Body": "Sprawdź top oferty tygodnia w katalogu.",
+    "n3Body": "Najlepsze oferty importu w tym tygodniu.",
     "n3Time": "Wczoraj"
   },
   "hero": {
-    "eyebrow": "NAJLEPSZY WYBÓR WE WROCŁAWIU",
+    "eyebrow": "IMPORT AUT POD KLUCZ",
     "viewCatalog": "ZOBACZ SZCZEGÓŁY",
-    "title": "Znajdź i sprzedaj swoje najlepsze auto łatwo",
-    "subtitle": "Pełna obsługa importu pod klucz — od wyboru auta po rejestrację w Polsce. Oszczędności do 40% w porównaniu z rynkiem lokalnym.",
+    "title": "Sprowadzamy auta z Europy — pod klucz",
+    "subtitle": "Pełna obsługa importu pod klucz — od wyboru auta po rejestrację w Polsce. Oszczędź nawet 40% względem rynku lokalnego.",
     "reviewsCount": "12K+",
     "reviewsLabel": "pozytywnych opinii",
     "freeInspection": "Stan: 0",
-    "makeOffer": "WNIOSEK O LEASING",
+    "makeOffer": "ZAMÓW KONSULTACJĘ",
     "new": "NOWY",
     "electric": "Najlepszy w klasie",
-    "explore": "ODKRYJ AUTA"
+    "explore": "ZOBACZ OFERTY"
   },
   "catalog": {
-    "title": "Nasz katalog samochodów",
-    "subtitle": "Zweryfikowane oferty z całej Europy",
+    "title": "Auta, które możemy sprowadzić",
+    "subtitle": "Przykładowe sprawdzone oferty z całej Europy",
     "model": "Model",
     "location": "Lokalizacja",
     "priceRange": "Zakres cen",
@@ -63,7 +63,7 @@
     "getQuote": "Uzyskaj wycenę",
     "priceFrom": "Cena od",
     "pricePerDay": "Cena za dobę",
-    "rentThisCar": "Wynajmij auto",
+    "rentThisCar": "Zapytaj o to auto",
     "perDay": "/ doba",
     "newBadge": "Nowość",
     "freeTestDrive": "Bezpłatna inspekcja",
@@ -71,8 +71,8 @@
     "brand": "Marka",
     "allBrands": "Wszystkie marki",
     "allCarModels": "Wszystkie modele",
-    "buyTab": "Kupno auta",
-    "rentTab": "Wynajem auta",
+    "buyTab": "Oferty importu",
+    "rentTab": "Polecane",
     "advancedSearch": "Szukanie zaawansowane"
   },
   "categories": {
@@ -85,33 +85,33 @@
     "wagon": "Kombi"
   },
   "services": {
-    "title": "Wszystkie usługi, które dla Ciebie zapewniamy",
-    "subtitle": "Kompleksowa obsługa importu samochodów z Europy — wybór, zakup, dostawa i rejestracja.",
+    "title": "Wszystko, czego potrzebujesz do sprowadzenia auta",
+    "subtitle": "Kompleksowy import samochodów z Europy — wybór, zakup, dostawa i rejestracja.",
     "statUsersValue": "180K +",
-    "statUsersLabel": "Aut na sprzedaż",
+    "statUsersLabel": "Sprowadzonych aut",
     "statReviewsValue": "12K +",
     "statReviewsLabel": "Opinii klientów",
     "statCarsValue": "48K +",
-    "statCarsLabel": "Dostępnych aut",
+    "statCarsLabel": "Udańych importów",
     "import": {
-      "title": "Wynajem auta",
-      "badge": "1200+ dostępnych aut",
-      "description": "Szeroki wybór aut do wynajęcia na każdy budżet i okazję."
+      "title": "Dobór auta",
+      "badge": "Wyszukiwanie w UE",
+      "description": "Szukamy i weryfikujemy odpowiednie auto w Europie pod Twój budżet i potrzeby."
     },
     "buy": {
-      "title": "Kupno auta",
-      "badge": "1200+ dostępnych aut",
-      "description": "Zweryfikowane oferty z całej Europy z pełną historią VIN."
+      "title": "Zakup za granicą",
+      "badge": "Oględziny na miejscu",
+      "description": "Oglądamy auto osobiście, kupujemy je w Twoim imieniu i załatwiamy formalności."
     },
     "sell": {
-      "title": "Sprzedaż auta",
-      "badge": "Inspekcja",
-      "description": "Sprzedaj swoje auto szybko i po najlepszej cenie."
+      "title": "Dostawa i rejestracja",
+      "badge": "Pod klucz",
+      "description": "Transport do Polski, formalności i pomoc w rejestracji — auto gotowe do jazdy."
     }
   },
   "about": {
     "title": "O firmie",
-    "description": "{siteName} jest Twoim asystentem w wyborze, zakupie i dostarczeniu pojazdu z UE do Polski. Pomagamy klientom dokonać udanego zakupu nowoczesnego samochodu w bardzo dobrym stanie. Dzięki rozwiniętemu systemowi logistycznemu dostarczamy pojazdy z dowolnego kraju UE zapewniając optymalny czas dostawy.",
+    "description": "{siteName} specjalizuje się w sprowadzaniu samochodów z UE do Polski. Pomagamy wybrać, kupić za granicą i dostarczyć nowoczesny pojazd w bardzo dobrym stanie — z pełną dokumentacją i optymalnym czasem dostawy.",
     "benefit1": {
       "title": "Bogate wyposażenie",
       "description": "Oferowane przez nas pojazdy posiadają bardzo dobre wyposażenie"
@@ -191,9 +191,9 @@
     "quality": "Jakościowy wybór",
     "qualityDesc": "Starannie sprawdzone samochody w bardzo dobrym stanie technicznym.",
     "service": "Ekskluzywna obsługa",
-    "serviceDesc": "Indywidualne podejście i wsparcie na każdym etapie zakupu.",
+    "serviceDesc": "Indywidualne wsparcie na każdym etapie sprowadzenia.",
     "transaction": "Szybka i bezpieczna transakcja",
-    "transactionDesc": "Bezpieczna płatność i pełna dokumentacja transakcji."
+    "transactionDesc": "Bezpieczne płatności i pełna dokumentacja transakcji importowej."
   },
   "app": {
     "title": "Znajdź swój wymarzony samochód jeszcze łatwiej z aplikacją",
@@ -222,8 +222,8 @@
     "sunday": "Niedziela: NIECZYNNE"
   },
   "footer": {
-    "showroom": "Salon",
-    "catalogLink": "Katalog aut",
+    "showroom": "Oferty",
+    "catalogLink": "Oferty importu",
     "featured": "Polecane",
     "newArrivals": "Nowości",
     "aboutTitle": "O {siteName}",
@@ -241,9 +241,9 @@
   },
   "modal": {
     "consultationTitle": "Uzyskaj konsultację",
-    "consultationSubtitle": "Zostaw dane kontaktowe — nasz specjalista oddzwoni w ciągu 15 minut.",
-    "quoteTitle": "Uzyskaj wycenę",
-    "quoteSubtitle": "Podaj swoje dane, a przygotujemy indywidualną wycenę dla tego auta.",
+    "consultationSubtitle": "Zostaw dane — doradzimy w sprawie sprowadzenia auta z Europy w ciągu 15 minut.",
+    "quoteTitle": "Wycena importu",
+    "quoteSubtitle": "Powiedz, czego potrzebujesz — przygotujemy wycenę sprowadzenia tego auta.",
     "searchCountry": "Szukaj kraju…",
     "errorRequired": "To pole jest wymagane",
     "errorPhone": "Podaj prawidłowy numer telefonu",
@@ -270,8 +270,8 @@
     "modalSubtitle": "{count, plural, one {# zapisane auto} few {# zapisane auta} many {# zapisanych aut} other {# zapisanych aut}}",
     "modalSubtitleEmpty": "Zapisane auta pojawią się tutaj",
     "emptyTitle": "Brak ulubionych",
-    "emptyDescription": "Kliknij serduszko przy aucie w katalogu, aby dodać je tutaj i wrócić do niego w dowolnym momencie.",
-    "browseCatalog": "Przeglądaj katalog"
+    "emptyDescription": "Kliknij serce przy ofercie, aby zapisać i wrócić do niej później.",
+    "browseCatalog": "Zobacz oferty"
   },
   "carDetail": {
     "originCountry": "Kraj pochodzenia",

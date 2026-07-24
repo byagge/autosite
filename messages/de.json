@@ -4,7 +4,7 @@
     "description": "Professioneller schlüsselfertiger Autoimport aus der EU. Auswahl, Kauf, Transport und Zulassung — alles an einem Ort."
   },
   "nav": {
-    "catalog": "Katalog",
+    "catalog": "Angebote",
     "about": "Über uns",
     "process": "Prozess",
     "reviews": "Bewertungen",
@@ -27,31 +27,31 @@
     "navLabel": "Navigation",
     "quickActions": "Schnellaktionen",
     "n1Title": "Neues Angebot: Volvo XC60",
-    "n1Body": "Wir haben ein Auto passend zu Ihrem Budget hinzugefügt.",
+    "n1Body": "Wir haben ein Auto passend zu Ihrem Importbudget gefunden.",
     "n1Time": "vor 2 Min.",
     "n2Title": "Importstatus aktualisiert",
     "n2Body": "Ihr Auto ist auf dem Weg nach Polen.",
     "n2Time": "vor 1 Std.",
     "n3Title": "{siteName} Newsletter",
-    "n3Body": "Sehen Sie die Top-Angebote der Woche im Katalog.",
+    "n3Body": "Die besten Importangebote dieser Woche.",
     "n3Time": "Gestern"
   },
   "hero": {
-    "eyebrow": "BESTE WAHL IN BRESLAU",
+    "eyebrow": "SCHLÜSSELFERTIGER AUTOIMPORT",
     "viewCatalog": "DETAILS ANSEHEN",
-    "title": "Finden & verkaufen Sie Ihr bestes Auto ganz einfach",
-    "subtitle": "Vollständiger Import aus einer Hand — von der Auswahl bis zur Zulassung in Polen. Bis zu 40 % sparen.",
+    "title": "Wir importieren Autos aus Europa — schlüsselfertig",
+    "subtitle": "Kompletter Import aus einer Hand — von der Auswahl bis zur Zulassung. Sparen Sie bis zu 40 % gegenüber dem lokalen Markt.",
     "reviewsCount": "12K+",
     "reviewsLabel": "Good Reviews",
     "freeInspection": "0 Zustand",
-    "makeOffer": "LEASING BEANTRAGEN",
+    "makeOffer": "BERATUNG ANFRAGEN",
     "new": "NEU",
     "electric": "Das Beste in der Klasse",
-    "explore": "AUTOS ENTDECKEN"
+    "explore": "ANGEBOTE ANSEHEN"
   },
   "catalog": {
-    "title": "Unser Autokatalog",
-    "subtitle": "Geprüfte Angebote aus ganz Europa",
+    "title": "Autos, die wir für Sie importieren",
+    "subtitle": "Beispielhafte geprüfte Angebote aus ganz Europa",
     "model": "Modell",
     "location": "Standort",
     "priceRange": "Preisspanne",
@@ -63,7 +63,7 @@
     "getQuote": "Angebot machen",
     "priceFrom": "Preis ab",
     "pricePerDay": "Preis pro Tag",
-    "rentThisCar": "Auto mieten",
+    "rentThisCar": "Dieses Auto anfragen",
     "perDay": "/ Tag",
     "newBadge": "Neu",
     "freeTestDrive": "Kostenlose Prüfung",
@@ -71,8 +71,8 @@
     "brand": "Marke",
     "allBrands": "Alle Marken",
     "allCarModels": "Alle Modelle",
-    "buyTab": "Auto kaufen",
-    "rentTab": "Auto mieten",
+    "buyTab": "Importangebote",
+    "rentTab": "Empfohlen",
     "advancedSearch": "Erweiterte Suche"
   },
   "categories": {
@@ -85,33 +85,33 @@
     "wagon": "Kombi"
   },
   "services": {
-    "title": "Alle Services, die wir für Sie erbringen",
+    "title": "Alles für Ihren Autoimport",
     "subtitle": "Umfassender Autoimport aus Europa — Auswahl, Kauf, Lieferung und Zulassung.",
     "statUsersValue": "180K +",
-    "statUsersLabel": "Autos zum Verkauf",
+    "statUsersLabel": "Importierte Autos",
     "statReviewsValue": "12K +",
     "statReviewsLabel": "Kundenbewertungen",
     "statCarsValue": "48K +",
-    "statCarsLabel": "Verfügbare Autos",
+    "statCarsLabel": "Erfolgreiche Importe",
     "import": {
-      "title": "Auto mieten",
-      "badge": "1200+ Autos verfügbar",
-      "description": "Große Auswahl an Mietwagen für jedes Budget und jeden Anlass."
+      "title": "Fahrzeugauswahl",
+      "badge": "EU-weite Suche",
+      "description": "Wir finden und prüfen das passende Auto in Europa für Ihr Budget und Ihre Wünsche."
     },
     "buy": {
-      "title": "Auto kaufen",
-      "badge": "1200+ Autos verfügbar",
-      "description": "Geprüfte Angebote aus ganz Europa mit vollständiger VIN-Historie."
+      "title": "Kauf im Ausland",
+      "badge": "Vor-Ort-Prüfung",
+      "description": "Wir prüfen das Auto vor Ort, kaufen es für Sie und erledigen die Formalitäten."
     },
     "sell": {
-      "title": "Auto verkaufen",
-      "badge": "Inspektion",
-      "description": "Verkaufen Sie Ihr Auto schnell und zum besten Preis."
+      "title": "Lieferung & Zulassung",
+      "badge": "Schlüsselfertig",
+      "description": "Transport nach Hause, Formalitäten und Hilfe bei der Zulassung — fahrbereit."
     }
   },
   "about": {
     "title": "Über uns",
-    "description": "{siteName} ist Ihr Assistent bei Auswahl, Kauf und Lieferung eines Fahrzeugs aus der EU nach Polen. Wir helfen Kunden, ein modernes Auto in sehr gutem Zustand zu kaufen.",
+    "description": "{siteName} ist spezialisiert auf den Import von Autos aus der EU. Wir helfen bei Auswahl, Kauf im Ausland und Lieferung eines modernen Fahrzeugs in sehr gutem Zustand — mit vollständiger Dokumentation.",
     "benefit1": {
       "title": "Reichhaltige Ausstattung",
       "description": "Unsere Fahrzeuge verfügen über sehr gute Ausstattung"
@@ -191,9 +191,9 @@
     "quality": "Qualitätsauswahl",
     "qualityDesc": "Sorgfältig geprüfte Autos in sehr gutem technischem Zustand.",
     "service": "Exklusiver Service",
-    "serviceDesc": "Individuelle Betreuung in jeder Phase des Kaufs.",
+    "serviceDesc": "Persönliche Begleitung in jeder Phase des Imports.",
     "transaction": "Schnelle und sichere Transaktion",
-    "transactionDesc": "Sichere Zahlung und vollständige Transaktionsdokumentation."
+    "transactionDesc": "Sichere Zahlungen und vollständige Dokumentation des Imports."
   },
   "app": {
     "title": "Finden Sie Ihr bestes Auto ganz einfach mit der App",
@@ -222,8 +222,8 @@
     "sunday": "Sonntag: GESCHLOSSEN"
   },
   "footer": {
-    "showroom": "Showroom",
-    "catalogLink": "Autokatalog",
+    "showroom": "Angebote",
+    "catalogLink": "Importangebote",
     "featured": "Empfohlen",
     "newArrivals": "Neuheiten",
     "aboutTitle": "Über {siteName}",
@@ -241,9 +241,9 @@
   },
   "modal": {
     "consultationTitle": "Beratung anfordern",
-    "consultationSubtitle": "Hinterlassen Sie Ihre Kontaktdaten — unser Spezialist ruft innerhalb von 15 Minuten zurück.",
-    "quoteTitle": "Angebot anfordern",
-    "quoteSubtitle": "Geben Sie Ihre Daten ein und wir erstellen ein individuelles Angebot für dieses Auto.",
+    "consultationSubtitle": "Hinterlassen Sie Ihre Daten — wir beraten Sie in 15 Minuten zum Autoimport aus Europa.",
+    "quoteTitle": "Importangebot",
+    "quoteSubtitle": "Sagen Sie uns, was Sie brauchen — wir erstellen ein Importangebot für dieses Auto.",
     "searchCountry": "Land suchen…",
     "errorRequired": "Dieses Feld ist erforderlich",
     "errorPhone": "Bitte geben Sie eine gültige Telefonnummer ein",
@@ -270,8 +270,8 @@
     "modalSubtitle": "{count, plural, one {# gespeichertes Auto} other {# gespeicherte Autos}}",
     "modalSubtitleEmpty": "Gespeicherte Autos erscheinen hier",
     "emptyTitle": "Noch keine Favoriten",
-    "emptyDescription": "Tippen Sie auf das Herz bei einem Auto im Katalog, um es hier zu speichern und jederzeit zurückzukehren.",
-    "browseCatalog": "Katalog durchsuchen"
+    "emptyDescription": "Tippen Sie auf das Herz bei einem Angebot, um es zu speichern.",
+    "browseCatalog": "Angebote ansehen"
   },
   "carDetail": {
     "originCountry": "Herkunftsland",

@@ -4,7 +4,7 @@
     "description": "Profesionální dovoz automobilů z EU na klíč. Výběr, nákup, doprava a registrace — vše na jednom místě."
   },
   "nav": {
-    "catalog": "Katalog",
+    "catalog": "Nabídky",
     "about": "O firmě",
     "process": "Proces",
     "reviews": "Recenze",
@@ -27,31 +27,31 @@
     "navLabel": "Navigace",
     "quickActions": "Rychlé akce",
     "n1Title": "Nová nabídka: Volvo XC60",
-    "n1Body": "Přidali jsme auto odpovídající vašemu rozpočtu.",
+    "n1Body": "Našli jsme auto odpovídající vašemu rozpočtu na dovoz.",
     "n1Time": "před 2 min",
     "n2Title": "Stav dovozu aktualizován",
     "n2Body": "Vaše auto je na cestě do Polska.",
     "n2Time": "před 1 hod.",
     "n3Title": "Newsletter {siteName}",
-    "n3Body": "Podívejte se na top nabídky týdne v katalogu.",
+    "n3Body": "Nejlepší nabídky dovozu tohoto týdne.",
     "n3Time": "Včera"
   },
   "hero": {
-    "eyebrow": "NEJLEPŠÍ VOLBA VE VRATISLAVI",
+    "eyebrow": "DOVOZ AUT NA KLÍČ",
     "viewCatalog": "ZOBRAZIT DETAIL",
-    "title": "Najděte a prodejte své nejlepší auto snadno",
-    "subtitle": "Kompletní dovoz na klíč — od výběru auta po registraci v Polsku. Úspora až 40 % oproti místnímu trhu.",
+    "title": "Dovážíme auta z Evropy — na klíč",
+    "subtitle": "Kompletní dovoz na klíč — od výběru vozu po registraci. Ušetřete až 40 % oproti místnímu trhu.",
     "reviewsCount": "12K+",
     "reviewsLabel": "dobrých recenzí",
     "freeInspection": "Stav: 0",
-    "makeOffer": "ŽÁDOST O LEASING",
+    "makeOffer": "OBJEDNAT KONZULTACI",
     "new": "NOVÉ",
     "electric": "Nejlepší ve třídě",
-    "explore": "PROZKOMAT AUTA"
+    "explore": "PROHLÉDNOUT NABÍDKY"
   },
   "catalog": {
-    "title": "Náš katalog automobilů",
-    "subtitle": "Ověřené nabídky z celé Evropy",
+    "title": "Auta, která můžeme dovézt",
+    "subtitle": "Ukázkové ověřené nabídky z celé Evropy",
     "model": "Model",
     "location": "Lokalita",
     "priceRange": "Cenové rozpětí",
@@ -63,7 +63,7 @@
     "getQuote": "Získat nabídku",
     "priceFrom": "Cena od",
     "pricePerDay": "Cena za den",
-    "rentThisCar": "Pronajmout auto",
+    "rentThisCar": "Poptat toto auto",
     "perDay": "/ den",
     "newBadge": "Novinka",
     "freeTestDrive": "Bezplatná prohlídka",
@@ -71,8 +71,8 @@
     "brand": "Značka",
     "allBrands": "Všechny značky",
     "allCarModels": "Všechny modely",
-    "buyTab": "Koupit auto",
-    "rentTab": "Pronájem auta",
+    "buyTab": "Nabídky dovozu",
+    "rentTab": "Doporučené",
     "advancedSearch": "Pokročilé vyhledávání"
   },
   "categories": {
@@ -85,33 +85,33 @@
     "wagon": "Kombi"
   },
   "services": {
-    "title": "Všechny služby, které vám poskytneme",
-    "subtitle": "Komplexní dovoz automobilů z Evropy — výběr, nákup, doprava a registrace.",
+    "title": "Vše pro dovoz auta",
+    "subtitle": "Komplexní dovoz vozů z Evropy — výběr, nákup, doprava a registrace.",
     "statUsersValue": "180K +",
-    "statUsersLabel": "Aut na prodej",
+    "statUsersLabel": "Dovezených aut",
     "statReviewsValue": "12K +",
     "statReviewsLabel": "Recenzí klientů",
     "statCarsValue": "48K +",
-    "statCarsLabel": "Dostupných aut",
+    "statCarsLabel": "Úspěšných dovozů",
     "import": {
-      "title": "Půjčení auta",
-      "badge": "1200+ dostupných aut",
-      "description": "Široký výběr aut k pronájmu pro každý rozpočet a příležitost."
+      "title": "Výběr vozu",
+      "badge": "Hledání v EU",
+      "description": "Najdeme a ověříme vhodné auto v Evropě podle vašeho rozpočtu a potřeb."
     },
     "buy": {
-      "title": "Koupě auta",
-      "badge": "1200+ dostupných aut",
-      "description": "Ověřené nabídky z celé Evropy s kompletní historií VIN."
+      "title": "Nákup v zahraničí",
+      "badge": "Prohlídka na místě",
+      "description": "Vůz osobně prohlédneme, koupíme za vás a vyřídíme dokumenty."
     },
     "sell": {
-      "title": "Prodej auta",
-      "badge": "Inspekce",
-      "description": "Prodejte své auto rychle a za nejlepší cenu."
+      "title": "Doprava a registrace",
+      "badge": "Na klíč",
+      "description": "Přeprava do země, formality a pomoc s registrací — připraveno k jízdě."
     }
   },
   "about": {
     "title": "O firmě",
-    "description": "{siteName} je váš asistent při výběru, nákupu a dodání vozidla z EU do Polska. Pomáháme klientům úspěšně koupit moderní auto ve výborném stavu.",
+    "description": "{siteName} se specializuje na dovoz aut z EU. Pomůžeme vám vybrat, koupit v zahraničí a dovézt moderní vůz ve velmi dobrém stavu — s kompletní dokumentací.",
     "benefit1": {
       "title": "Bohatá výbava",
       "description": "Naše vozidla mají velmi dobrou výbavu"
@@ -191,9 +191,9 @@
     "quality": "Kvalitní výběr",
     "qualityDesc": "Pečlivě prověřená auta ve velmi dobrém technickém stavu.",
     "service": "Exkluzivní servis",
-    "serviceDesc": "Individuální přístup a podpora v každé fázi nákupu.",
+    "serviceDesc": "Osobní podpora v každé fázi dovozu.",
     "transaction": "Rychlá a bezpečná transakce",
-    "transactionDesc": "Bezpečná platba a kompletní dokumentace transakce."
+    "transactionDesc": "Bezpečné platby a kompletní dokumentace dovozu."
   },
   "app": {
     "title": "Najděte vysněné auto ještě snáz s aplikací",
@@ -222,8 +222,8 @@
     "sunday": "Neděle: ZAVŘENO"
   },
   "footer": {
-    "showroom": "Showroom",
-    "catalogLink": "Katalog aut",
+    "showroom": "Nabídky",
+    "catalogLink": "Nabídky dovozu",
     "featured": "Doporučené",
     "newArrivals": "Novinky",
     "aboutTitle": "O {siteName}",
@@ -241,9 +241,9 @@
   },
   "modal": {
     "consultationTitle": "Získat konzultaci",
-    "consultationSubtitle": "Zanechte kontaktní údaje — náš specialista zavolá do 15 minut.",
-    "quoteTitle": "Získat nabídku",
-    "quoteSubtitle": "Zadejte své údaje a připravíme individuální nabídku pro toto auto.",
+    "consultationSubtitle": "Zanechte kontakt — do 15 minut poradíme s dovozem auta z Evropy.",
+    "quoteTitle": "Kalkulace dovozu",
+    "quoteSubtitle": "Napište, co potřebujete — připravíme kalkulaci dovozu tohoto vozu.",
     "searchCountry": "Hledat zemi…",
     "errorRequired": "Toto pole je povinné",
     "errorPhone": "Zadejte platné telefonní číslo",
@@ -270,8 +270,8 @@
     "modalSubtitle": "{count, plural, one {# uložené auto} few {# uložená auta} many {# uložených aut} other {# uložených aut}}",
     "modalSubtitleEmpty": "Uložená auta se zobrazí zde",
     "emptyTitle": "Zatím žádné oblíbené",
-    "emptyDescription": "Klikněte na srdíčko u auta v katalogu a uložte si ho sem pro pozdější návrat.",
-    "browseCatalog": "Prohlížet katalog"
+    "emptyDescription": "Klepněte na srdce u nabídky a uložte si ji na později.",
+    "browseCatalog": "Prohlédnout nabídky"
   },
   "carDetail": {
     "originCountry": "Země původu",
